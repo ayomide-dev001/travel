@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkyJet | Flights</title>
+    <link rel="stylesheet" href="css/travel.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo"><span>Sky</span>Jet ✈️</a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="flights.html" class="active-link">Flights</a></li>
+          <li><a href="payment.html">Payment</a></li>
+          <li><a href="ticket.html">Ticket</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="page-hero bg-flights">
+      <div class="section-overlay"></div>
+      <div class="container page-hero-content">
+        <h1>Available Flights ✈️</h1>
+        <p>Filter flights by class and book your trip easily.</p>
+      </div>
+    </section>
+
+    <!-- FILTER -->
+    <section class="section light">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-item">
+            <label>Search Route</label>
+            <input
+              type="text"
+              id="searchRoute"
+              placeholder="e.g. Lagos → Dubai"
+            />
+          </div>
+
+          <div class="filter-item">
+            <label>Class</label>
+            <select id="classFilter">
+              <option value="All">All</option>
+              <option value="Economy">Economy</option>
+              <option value="Business">Business</option>
+              <option value="First Class">First Class</option>
+            </select>
+          </div>
+
+          <div class="filter-item">
+            <label>Max Price (₦)</label>
+            <input type="number" id="maxPrice" placeholder="e.g. 1000000" />
+          </div>
+
+          <button class="btn" id="applyFilterBtn">Apply Filter</button>
+          <button class="btn outline" id="resetFilterBtn">Reset</button>
+        </div>
+
+        <!-- FLIGHTS LIST -->
+        <div class="grid" id="flightsGrid"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> SkyJet. All rights reserved.</p>
+        <a href="index.html" class="back-top">Back to Home ↑</a>
+      </div>
+    </footer>
+
+    <script src="javascript/travel.js"></script>
+  </body>
+</html>

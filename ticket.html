@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkyJet | Flight Ticket</title>
+    <link rel="stylesheet" href="css/travel.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo"><span>Sky</span>Jet ✈️</a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="flights.html">Flights</a></li>
+          <li><a href="payment.html">Payment</a></li>
+          <li><a href="ticket.html" class="active-link">Ticket</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </nav>
+    </header>
+
+    <section class="page-hero bg-contact">
+      <div class="section-overlay"></div>
+      <div class="container page-hero-content">
+        <h1>Your Flight Ticket 🎫</h1>
+        <p>Print your ticket or save as PDF.</p>
+      </div>
+    </section>
+
+    <section class="section light">
+      <div class="container">
+        <div class="ticket-wrap">
+          <div class="ticket" id="ticketArea">
+            <div class="ticket-top">
+              <div>
+                <h2>SkyJet ✈️</h2>
+                <p class="ticket-small">Boarding Pass</p>
+              </div>
+              <div class="ticket-code">
+                <p>Ticket ID</p>
+                <h3 id="ticketId">SJ-000000</h3>
+              </div>
+            </div>
+
+            <div class="ticket-body">
+              <div class="ticket-row">
+                <div class="ticket-col">
+                  <p class="ticket-label">Passenger</p>
+                  <h3 id="tPassenger">-</h3>
+                </div>
+                <div class="ticket-col">
+                  <p class="ticket-label">Class</p>
+                  <h3 id="tClass">-</h3>
+                </div>
+                <div class="ticket-col">
+                  <p class="ticket-label">Passengers</p>
+                  <h3 id="tPassengers">-</h3>
+                </div>
+              </div>
+
+              <div class="ticket-row">
+                <div class="ticket-col">
+                  <p class="ticket-label">Route</p>
+                  <h3 id="tRoute">-</h3>
+                </div>
+                <div class="ticket-col">
+                  <p class="ticket-label">Date</p>
+                  <h3 id="tDate">-</h3>
+                </div>
+                <div class="ticket-col">
+                  <p class="ticket-label">Total Paid</p>
+                  <h3 id="tTotal">₦0</h3>
+                </div>
+              </div>
+
+              <div class="ticket-barcode">
+                <div class="barcode"></div>
+                <p class="ticket-small">
+                  Show this ticket at the airport check-in.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ticket-actions">
+            <button class="btn" id="printTicketBtn">Print Ticket</button>
+            <a href="flights.html" class="btn outline">Book Another Flight</a>
+          </div>
+
+          <p class="form-message" id="ticketMessage"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> SkyJet. All rights reserved.</p>
+        <a href="index.html" class="back-top">Back to Home ↑</a>
+      </div>
+    </footer>
+
+    <script src="javascript/travel.js"></script>
+  </body>
+</html>

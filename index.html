@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkyJet | Plane Travel Booking</title>
+    <link rel="stylesheet" href="css/travel.css" />
+    <link
+      rel="icon"
+      href="https://cdn-icons-png.flaticon.com/512/1048/1048314.png"
+    />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <header class="header" id="top">
+      <nav class="navbar container">
+        <a href="index.html" class="logo"> <span>Sky</span>Jet ✈️ </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="flight.html">Flights</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact" class="btn small">Book Flight</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </nav>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>Fly Smarter. Fly Faster. Fly SkyJet ✈️</h1>
+          <p>
+            Book affordable flights worldwide with comfort, speed, and trusted
+            airline partners. Enjoy smooth booking, flexible deals, and 24/7
+            support.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="flight.html" class="btn">Search Flights</a>
+            <a href="#about" class="btn outline">Learn More</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <h3>15k+</h3>
+              <p>Bookings</p>
+            </div>
+            <div class="stat">
+              <h3>120+</h3>
+              <p>Airports</p>
+            </div>
+            <div class="stat">
+              <h3>4.9★</h3>
+              <p>Ratings</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h2>Quick Flight Search ✈️</h2>
+
+          <form class="search-form" id="quickSearchForm">
+            <label>
+              From
+              <input
+                type="text"
+                id="quickFrom"
+                placeholder="e.g. Lagos (LOS)"
+                required
+              />
+            </label>
+
+            <label>
+              To
+              <input
+                type="text"
+                id="quickTo"
+                placeholder="e.g. London (LHR)"
+                required
+              />
+            </label>
+
+            <label>
+              Departure Date
+              <input type="date" id="quickDate" required />
+            </label>
+
+            <label>
+              Class
+              <select id="quickClass" required>
+                <option value="">Select</option>
+                <option value="Economy">Economy</option>
+                <option value="Business">Business</option>
+                <option value="First Class">First Class</option>
+              </select>
+            </label>
+
+            <button type="submit" class="btn full">Search Flights</button>
+            <p class="form-message" id="quickMessage"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <h2>About SkyJet</h2>
+          <p>We help travelers book flights easily, safely, and fast.</p>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <h3>✔ Secure Booking</h3>
+            <p>Trusted airline partners with secure booking and support.</p>
+          </div>
+          <div class="feature">
+            <h3>✔ Fast Ticketing</h3>
+            <p>Instant ticket confirmation after successful payment.</p>
+          </div>
+          <div class="feature">
+            <h3>✔ Best Prices</h3>
+            <p>Affordable flight deals for everyone.</p>
+          </div>
+          <div class="feature">
+            <h3>✔ 24/7 Support</h3>
+            <p>We are always available to assist you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="section light" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <h2>Customer Reviews</h2>
+          <p>Real feedback from SkyJet travelers.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card review">
+            <p>
+              “Smooth booking and great deals. My London flight was perfect!”
+            </p>
+            <h4>— Sarah</h4>
+          </div>
+          <div class="card review">
+            <p>“Customer service is fast! I got my ticket within minutes.”</p>
+            <h4>— Emmanuel</h4>
+          </div>
+          <div class="card review">
+            <p>“Best flight deals in Nigeria. I’ll book again!”</p>
+            <h4>— Blessing</h4>
+          </div>
+          <div class="card review">
+            <p>“The ticket page is beautiful and I printed it easily!”</p>
+            <h4>— Ayomide</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section bg-contact" id="contact">
+      <div class="section-overlay"></div>
+
+      <div class="container">
+        <div class="section-head white">
+          <h2>Book Your Flight</h2>
+          <p>Start your booking from the Flights page.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>SkyJet Support</h3>
+            <p><b>Email:</b> support@skyjet.com</p>
+            <p><b>Phone:</b> +234 800 000 0000</p>
+            <p><b>Office:</b> Lagos, Nigeria</p>
+
+            <div class="mini-box">
+              <h4>Available Hours</h4>
+              <p>Mon - Sun: 24/7 Support</p>
+            </div>
+
+            <a class="btn full" href="flights.html">Go to Flights</a>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <label>
+              Full Name
+              <input
+                type="text"
+                id="fullName"
+                placeholder="Enter your name"
+                required
+              />
+            </label>
+
+            <label>
+              Email Address
+              <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+              />
+            </label>
+
+            <label>
+              Message
+              <textarea
+                id="message"
+                placeholder="Tell us what you need..."
+                required
+              ></textarea>
+            </label>
+
+            <button type="submit" class="btn full">Send Message</button>
+            <p class="form-message" id="contactMessage"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> SkyJet. All rights reserved.</p>
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="javascript/travel.js"></script>
+  </body>
+</html>

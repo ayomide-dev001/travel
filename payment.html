@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkyJet | Payment</title>
+    <link rel="stylesheet" href="css/travel.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo"><span>Sky</span>Jet ✈️</a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="flights.html">Flights</a></li>
+          <li><a href="payment.html" class="active-link">Payment</a></li>
+          <li><a href="ticket.html">Ticket</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </nav>
+    </header>
+
+    <section class="page-hero bg-deals">
+      <div class="section-overlay dark"></div>
+      <div class="container page-hero-content">
+        <h1>Payment 💳</h1>
+        <p>Complete payment to generate your ticket.</p>
+      </div>
+    </section>
+
+    <section class="section light">
+      <div class="container payment-grid">
+        <div class="summary-box">
+          <h2>Booking Summary</h2>
+          <div class="summary-item">
+            <span>Route:</span> <b id="sumRoute">-</b>
+          </div>
+          <div class="summary-item">
+            <span>Class:</span> <b id="sumClass">-</b>
+          </div>
+          <div class="summary-item">
+            <span>Passengers:</span> <b id="sumPassengers">-</b>
+          </div>
+          <div class="summary-item">
+            <span>Date:</span> <b id="sumDate">-</b>
+          </div>
+          <div class="summary-item total">
+            <span>Total:</span> <b id="sumTotal">₦0</b>
+          </div>
+        </div>
+
+        <form class="payment-form" id="paymentForm">
+          <h2>Card Payment</h2>
+
+          <label>
+            Cardholder Name
+            <input
+              type="text"
+              id="cardName"
+              placeholder="e.g. Ayomide"
+              required
+            />
+          </label>
+
+          <label>
+            Card Number
+            <input
+              type="text"
+              id="cardNumber"
+              maxlength="19"
+              placeholder="1234 5678 9012 3456"
+              required
+            />
+          </label>
+
+          <div class="two-cols">
+            <label>
+              Expiry
+              <input
+                type="text"
+                id="expiry"
+                placeholder="MM/YY"
+                maxlength="5"
+                required
+              />
+            </label>
+
+            <label>
+              CVV
+              <input
+                type="password"
+                id="cvv"
+                maxlength="3"
+                placeholder="123"
+                required
+              />
+            </label>
+          </div>
+
+          <button type="submit" class="btn full">Pay & Generate Ticket</button>
+          <p class="form-message" id="paymentMessage"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> SkyJet. All rights reserved.</p>
+        <a href="ticket.html" class="back-top">Go to Ticket ↑</a>
+      </div>
+    </footer>
+
+    <script src="javascript/travel.js"></script>
+  </body>
+</html>
